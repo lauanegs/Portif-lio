@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lauane Gonzaga · Product Designer</title>
+<meta name="description" content="Portfólio de Lauane Gonzaga, Product Designer com base técnica em desenvolvimento.">
+
+<!-- Fontes: Fraunces (títulos), Space Grotesk (texto), Caveat (traço à mão) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== marcador de traço (fica escondido, usado só como "tinta" reaproveitável) ===== -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <filter id="textura-papel">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="ruido"/>
+      <feColorMatrix in="ruido" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.02 0"/>
+    </filter>
+  </defs>
+</svg>
+
+<!-- ===== NAVEGAÇÃO ===== -->
+<header class="nav" id="nav">
+  <a href="#topo" class="nav__logo" aria-label="Início">LG<span class="nav__logo-dot">.</span></a>
+  <nav class="nav__links">
+    <a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#traco">Traço</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <a href="assets/cv/curriculo-lauane-gonzaga.pdf" class="btn btn--ghost nav__cv" download>Currículo</a>
+  <button class="nav__burger" id="navBurger" aria-label="Abrir menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="topo">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__texto">
+      <p class="eyebrow" data-reveal>design · código · traço</p>
+      <h1 class="hero__titulo" data-reveal>
+        Penso a interface,<br>
+        construo em código <span class="riscado-wrap">e<svg class="risco" viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M4 24C60 6 140 4 180 18C220 32 260 10 296 20" /></svg></span><br>
+        desenho por prazer.
+      </h1>
+      <p class="hero__sub" data-reveal>
+        Sou a Lauane, product designer com estrada percorrida em desenvolvimento full stack.
+        Desenho telas sabendo exatamente até onde a ideia pode ir tecnicamente, porque também sou eu quem constrói.
+      </p>
+      <div class="hero__acoes" data-reveal>
+        <a href="#projetos" class="btn btn--primario">Ver projetos</a>
+        <a href="assets/cv/curriculo-lauane-gonzaga.pdf" class="btn btn--linha" download>Baixar currículo</a>
+      </div>
+      <div class="hero__redes" data-reveal>
+        <a href="https://www.linkedin.com/in/lauane-gonzaga-e-silva" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/lauanegs" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.behance.net/lauanegonzaga" target="_blank" rel="noopener">Behance</a>
+        <a href="https://instagram.com/lauane_drawing" target="_blank" rel="noopener">@lauane_drawing</a>
+      </div>
+    </div>
+
+    <div class="hero__retrato" data-reveal>
+      <svg class="moldura" viewBox="0 0 420 480" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M18 40 C10 140 8 340 26 420 C90 462 320 462 396 430 C412 340 410 120 392 46 C310 8 90 6 18 40 Z" />
+      </svg>
+      <img src="assets/img/retrato.jpg" alt="Retrato de Lauane Gonzaga" class="hero__foto">
+      <span class="hero__legenda">Patos de Minas, MG</span>
+    </div>
+  </section>
+
+  <p class="scroll-cue" aria-hidden="true"><span>role para conhecer o trabalho</span></p>
+
+  <!-- ===== SOBRE ===== -->
+  <section class="secao" id="sobre">
+    <div class="secao__cabecalho" data-reveal>
+      <p class="eyebrow">sobre</p>
+      <h2>Metade tela, metade código.</h2>
+    </div>
+
+    <div class="sobre__grid">
+      <div class="sobre__texto" data-reveal>
+        <p>
+          Curso Sistemas de Informação na UNIPAM e construí minha base em produto do jeito mais direto possível:
+          fazendo. Passei por estágio em desenvolvimento na Prefeitura de Patos de Minas, onde ajudei a
+          desenvolver soluções para digitalizar processos administrativos municipais. Hoje, na UNIPAM, sigo em
+          projetos que unem prototipação no Figma com front-end e back-end de verdade, do wireframe ao deploy.
+        </p>
+        <p>
+          Antes disso, ensinei lógica de programação e robótica pra crianças na Hero Geek, o que me obrigou a
+          traduzir ideias complexas em algo simples, um exercício que uso até hoje pra pensar em interface.
+        </p>
+        <p>
+          Fora do Figma, desenho retratos realistas a lápis desde sempre <a href="https://instagram.com/lauane_drawing" target="_blank" rel="noopener" class="link-traco">(@lauane_drawing)</a>.
+          É de lá que vem minha obsessão por proporção, luz e detalhe, as mesmas coisas que eu olho numa interface.
+        </p>
+      </div>
+
+      <div class="sobre__skills" data-reveal>
+        <div class="skill-card">
+          <h3>Design</h3>
+          <ul>
+            <li>Figma</li>
+            <li>Prototipação</li>
+            <li>Wireframes</li>
+            <li>Identidade visual</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Front-end</h3>
+          <ul>
+            <li>React</li>
+            <li>TypeScript</li>
+            <li>JavaScript</li>
+            <li>HTML / CSS</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Back-end</h3>
+          <ul>
+            <li>PHP</li>
+            <li>Java</li>
+            <li>C#</li>
+            <li>PostgreSQL / SQL Server</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Processo</h3>
+          <ul>
+            <li>Git / GitHub</li>
+            <li>Docker</li>
+            <li>Azure DevOps</li>
+            <li>RabbitMQ</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJETOS ===== -->
+  <section class="secao secao--projetos" id="projetos">
+    <div class="secao__cabecalho" data-reveal>
+      <p class="eyebrow">projetos</p>
+      <h2>Três formas de resolver um problema.</h2>
+    </div>
+
+    <!-- CASE 1: FLUIR -->
+    <article class="case" data-reveal>
+      <div class="case__imagem">
+        <img src="assets/img/fluir-cover.jpg" alt="Capa do projeto Fluir, aplicativo de gestão financeira">
+      </div>
+      <div class="case__conteudo">
+        <p class="case__tag">Projeto pessoal · UX/UI + Front-end</p>
+        <h3>Fluir</h3>
+        <p class="case__desc">
+          Um app de gestão financeira criado como estudo, do zero à identidade visual. O foco não era só a tela
+          final, era o processo inteiro: um sistema de componentes próprio, animações e microinterações
+          construídas no Figma, e a montagem dos frames de apresentação como se fosse um produto real indo a
+          pitch.
+        </p>
+        <ul class="case__lista">
+          <li>Sistema de componentes reutilizáveis</li>
+          <li>Animações e microinterações no Figma</li>
+          <li>Wireframes até identidade visual completa</li>
+        </ul>
+        <div class="case__acoes">
+          <a href="https://www.figma.com/design/t1T0t4iJjjewDTljLP09vz/app-finan%C3%A7as?node-id=83-20&t=XyZr0MS4EAiOsCDd-1" class="btn btn--linha case__link" target="_blank" rel="noopener">Ver protótipo no Figma →</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- CASE 2: HISTOPAT -->
+    <article class="case case--invertido" data-reveal>
+      <div class="case__imagem">
+        <img src="assets/img/histopat-cover.jpg" alt="Capa do projeto HistoPat, atlas histológico digital">
+      </div>
+      <div class="case__conteudo">
+        <p class="case__tag">Projeto acadêmico · Sistemas de Informação × Medicina</p>
+        <h3>HistoPat</h3>
+        <p class="case__desc">
+          Um site e painel administrativo para gerenciar lâminas histológicas da UNIPAM: o atlas histológico
+          digital da faculdade. O desafio veio de fora do meu curso, foi proposto pela Medicina, o que significou
+          entender uma linguagem técnica diferente da minha e traduzir isso em uma interface que qualquer
+          estudante conseguisse usar sem manual.
+        </p>
+        <ul class="case__lista">
+          <li>Levantamento de requisitos com outra área</li>
+          <li>Site público + painel administrativo</li>
+          <li>Gestão de conteúdo científico complexo</li>
+        </ul>
+        <div class="case__acoes">
+          <a href="https://www.figma.com/design/qLfTcIXPRqN0e0HtiI99EJ/HistoPat?node-id=279-125&t=N6MeVpvKuYbtRMvp-1" class="btn btn--linha case__link" target="_blank" rel="noopener">Ver protótipo no Figma →</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- CASE 3: CENTRO ESPÍRITA -->
+    <article class="case" data-reveal>
+      <div class="case__imagem">
+        <img src="assets/img/centro-espirita-cover.jpg" alt="Capa do site institucional do Centro Espírita Eurípedes Barsanulfo">
+      </div>
+      <div class="case__conteudo">
+        <p class="case__tag">Freelance · Web design responsivo</p>
+        <h3>Centro Espírita Eurípedes Barsanulfo</h3>
+        <p class="case__desc">
+          Template institucional desenvolvido para dois sites do Centro, como trabalho freelancer. O desafio
+          aqui era outro: traduzir acolhimento e identidade espiritual em uma interface web clara, responsiva e
+          fácil de navegar, para um público que nem sempre está familiarizado com sites.
+        </p>
+        <ul class="case__lista">
+          <li>Layout 100% responsivo</li>
+          <li>Cliente real, entrega real</li>
+          <li>Identidade visual acolhedora</li>
+        </ul>
+        <div class="case__acoes">
+          <a href="https://www.figma.com/design/mxABMTDLoM683E0sR7jTGU/Portal-EuB?node-id=578-623&t=NyclNR0m9Luz09iM-1" class="btn btn--linha case__link" target="_blank" rel="noopener">Ver protótipo no Figma →</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===== TRAÇO / DESENHOS ===== -->
+  <section class="secao secao--traco" id="traco">
+    <div class="secao__cabecalho" data-reveal>
+      <p class="eyebrow">fora do figma</p>
+      <h2>Meu outro traço.</h2>
+    </div>
+
+    <div class="traco__grid" data-reveal>
+      <div class="traco__texto">
+        <p>
+          Desenho retratos realistas a lápis desde a adolescência. Não é hobby decorativo de currículo, é onde
+          eu treino o olho pra proporção, luz, sombra e detalhe. As mesmas coisas que eu procuro quando reviso
+          uma tela antes de entregar.
+        </p>
+        <a href="https://instagram.com/lauane_drawing" target="_blank" rel="noopener" class="btn btn--primario">
+          Ver desenhos no Instagram →
+        </a>
+      </div>
+
+      <div class="traco__placeholders">
+        <div class="traco__quadro traco__quadro--imagem">
+          <img src="assets/img/desenho-1.jpg" alt="Desenho realista a lápis de colorido, retrato duplo, feito por Lauane Gonzaga">
+        </div>
+        <div class="traco__quadro traco__quadro--imagem">
+          <img src="assets/img/desenho-2.jpg" alt="Desenho realista a lápis grafite, feito por Lauane Gonzaga">
+        </div>
+        <div class="traco__quadro traco__quadro--imagem">
+          <img src="assets/img/desenho-3.jpg" alt="Desenho realista a lápis de cor, retrato duplo, feito por Lauane Gonzaga">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTATO ===== -->
+  <section class="secao secao--contato" id="contato">
+    <div class="contato__conteudo" data-reveal>
+      <p class="eyebrow">contato</p>
+      <h2>Vamos conversar sobre<br>o próximo projeto?</h2>
+      <a href="mailto:lauanegonzagasilva@gmail.com" class="contato__email">lauanegonzagasilva@gmail.com</a>
+      <div class="contato__redes">
+        <a href="https://www.linkedin.com/in/lauane-gonzaga-e-silva" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/lauanegs" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.behance.net/lauanegonzaga" target="_blank" rel="noopener">Behance</a>
+        <a href="https://instagram.com/lauane_drawing" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      <a href="assets/cv/curriculo-lauane-gonzaga.pdf" class="btn btn--linha" download>Baixar currículo em PDF</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <span>Lauane Gonzaga © <span id="ano"></span></span>
+  <span class="rodape__assinatura">feito à mão, com café e Figma</span>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
